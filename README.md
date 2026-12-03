@@ -4,21 +4,21 @@ This repository contains eleven Jupyter Notebook experiments covering foundation
 
 ## Experiments
 
-### 1. NumPy and Pandas Basics ([`Experiment-1.ipynb`](Experiment-1.ipynb))
+### 1. NumPy and Pandas Basics ([`Experiment-01.ipynb`](Experiment-01.ipynb))
 Covers:
 - Creating and modifying NumPy arrays
 - Array arithmetic and filtering
 - Creating a Pandas DataFrame
 - Selecting columns, rows, and slices
 
-### 2. Exploratory Data Analysis ([`Experiment-2.ipynb`](Experiment-2.ipynb))
+### 2. Exploratory Data Analysis ([`Experiment-02.ipynb`](Experiment-02.ipynb))
 Creates a sample dataset and explores it by:
 - Viewing rows, dataset dimensions, and column types
 - Computing descriptive statistics
 - Counting missing values
 - Finding and removing duplicate rows
 
-### 3. Data Visualization ([`Experiment-3.ipynb`](Experiment-3.ipynb))
+### 3. Data Visualization ([`Experiment-03.ipynb`](Experiment-03.ipynb))
 Creates a sample dataset and visualizes it with:
 - Histograms
 - Box plots
@@ -26,42 +26,42 @@ Creates a sample dataset and visualizes it with:
 - Pair plots
 - Correlation heatmaps
 
-### 4. Data Preprocessing, Imputation, and Encoding ([`Experiment-4.ipynb`](Experiment-4.ipynb))
+### 4. Data Preprocessing, Imputation, and Encoding ([`Experiment-04.ipynb`](Experiment-04.ipynb))
 Covers:
 - Creating a sample student dataset with missing values and categorical columns
 - Checking missing value counts (`isnull().sum()`)
 - Imputing missing values with mean, median, and forward fill (`ffill()`)
 - Encoding categorical columns (`Gender`, `Result`) using `.map()`
 
-### 5. Outlier Detection and Treatment ([`Experiment-5.ipynb`](Experiment-5.ipynb))
+### 5. Outlier Detection and Treatment ([`Experiment-05.ipynb`](Experiment-05.ipynb))
 Covers:
 - Detecting outliers using the Interquartile Range (IQR) method (`Q1`, `Q3`, `IQR`, lower/upper bounds)
 - Plotting box plots with annotated IQR outliers and limit lines
 - Treating IQR outliers using conditional replacement (`np.where`) and `.clip()`
 - Detecting outliers using Z-scores (`scipy.stats.zscore` and 3-sigma limits) and capping with `.clip()`
 
-### 6. Feature Engineering, Scaling, and PCA ([`Experiment-6.ipynb`](Experiment-6.ipynb))
+### 6. Feature Engineering, Scaling, and PCA ([`Experiment-06.ipynb`](Experiment-06.ipynb))
 Covers:
 - Feature normalization with `MinMaxScaler` and standardization with `StandardScaler`
 - Computing the covariance matrix on standardized data (`np.cov`)
 - Eigenvalue and eigenvector decomposition (`np.linalg.eig`) and explained variance ratios
 - Projecting data onto the top two principal components (`PC1`, `PC2`)
 
-### 7. Linear Regression — Simple and Multiple ([`Experiment-7.ipynb`](Experiment-7.ipynb))
+### 7. Linear Regression — Simple and Multiple ([`Experiment-07.ipynb`](Experiment-07.ipynb))
 Covers:
 - Training a Simple Linear Regression model (`Study Hours` vs `Marks`), predicting on new input, and plotting the regression line
 - Training a Multiple Linear Regression model (`StudyHours` and `Attendance` -> `Marks`) and displaying the regression equation
 - Evaluating models using R², MSE, and RMSE
 - Visualizing actual vs predicted marks, residuals, and a 3D regression plane
 
-### 8. Logistic Regression — Binary Classification ([`Experiment-8.ipynb`](Experiment-8.ipynb))
+### 8. Logistic Regression — Binary Classification ([`Experiment-08.ipynb`](Experiment-08.ipynb))
 Covers:
 - Stratified train/test splitting on student `Study_Hours` and `Result` (`Pass`/`Fail`)
 - Training a `LogisticRegression` model and inspecting learned parameters and class probabilities
 - Plotting the logistic probability curve with a `0.5` decision threshold
 - Evaluating with accuracy, confusion matrix heatmap, precision, recall, F1-score, and classification report
 
-### 9. Decision Tree Classification ([`Experiment-9.ipynb`](Experiment-9.ipynb))
+### 9. Decision Tree Classification ([`Experiment-09.ipynb`](Experiment-09.ipynb))
 Covers:
 - Stratified train/test splitting on `Study_Hours` and `Attendance` (`Pass`/`Fail`)
 - Training a `DecisionTreeClassifier` (`criterion="gini"`, `max_depth=2`)
